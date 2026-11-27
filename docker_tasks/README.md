@@ -173,27 +173,76 @@ apt update && apt install -y fastfetch htop inxi cmatrix hollywood caca-utils mc
 ```shell
 htop
 ```
-![Скрин вывода htop]()
+![Скрин вывода htop](/docker_tasks/images/htop.jpg)
 
 > Выйти из `htop` можно по **Q**
 
 ```shell
 cmatrix
 ```
-![Скрин вывода cmatrix]()
+![Скрин вывода cmatrix](/docker_tasks/images/cmatrix.jpg)
 
 > Выйти из `cmatrix` можно по **Q**
 
 ```shell
 cacafire
 ```
-> Выйти из `cmatrix` можно по **Ctrl+C**
+![Скрин вывода cacafire](/docker_tasks/images/cacafire.jpg)bash
+
+> Выйти из `cacafire` можно по **Ctrl+C**
 
 ```shell
 hollywood
 ```
-![Скрин вывода hollywood]()bash
+![Скрин вывода hollywood](/docker_tasks/images/hollywood.jpg)bash
 
 > Выйти из `hollywood` можно по `Ctrl-C`
 
 Выйти из контейнера можно командой `exit`
+
+### Отредактировать текст страницы приветствия **Nginx** (Находится в разработке!)
+
+Если вы случайно вышли из контейнера, то снова выполните вход:
+```shell
+docker exec -it my-nginx /bin/bash
+```
+Открыть файл `index.html` для редактирования содержимого
+```shell
+micro /usr/share/nginx/html/index.html
+```
+Файл index.html
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Приветственная страница index.html</title>
+</head>
+<body>
+    <h1>Привет из контейнера index.html! 🐳</h1>
+    <p>Здесь может быть любой русский текст.</p>
+</body>
+</html>
+```
+отредайтируйте и сохраните по `Ctrl+S` и выйти из режима редактирования по `Ctrl+Q` или `F4`
+
+[Проверить изменения на открытой странице >>](http://localhost:84/)
+
+![Скрин изменённой страницы в браузере](/docker_tasks/images/updated_page_in_browser.jpg)
+
+Выйти из контейнера:
+```shell
+exit
+```
+Остановить все запущенные контейнеры
+```shell
+docker stop $(docker ps -q)
+```
+Удалить все остановленные контейнеры
+```shell
+docker container prune $(docker ps -q)
+```
+Удалить все образы
+```shell
+docker rmi $(docker images -q)
+```

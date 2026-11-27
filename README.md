@@ -12,3 +12,4 @@
 - [Docker](https://github.com/kostyass321/1234/blob/main/docker.md)
 - [Совместный проект с одногрупнниками](https://github.com/RobertFreemen/Teamcomade_site)
 - [Мой репозиторий с сайтом](https://github.com/kostyass321/my_new_site)
+- [Лабораторные работы с Docker](https://github.com/kostyass321/1234/tree/main/docker_tasks)

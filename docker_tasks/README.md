@@ -4,7 +4,7 @@
 
 - [Практическая работа 2 Welcome to Docker](/docker_tasks/WelcDocker.md)
 
-- [Практическая работа 3 Apache]
+- [Практическая работа 3 Apache](/docker_tasks/apache.md)
 
 - [Практическая работа 4 Adminer (альтернатива phpMyAdmin)](/docker_tasks/adminer.md)
 

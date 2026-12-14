@@ -32,7 +32,7 @@
 
 - [Практическая работа 16 HTTP-сервер для раздачи файлов](/docker_tasks/HTTPserver.md)
 
-- [Практическая работа 17 cAdvisor (мониторинг контейнеров)]
+- [Практическая работа 17 cAdvisor (мониторинг контейнеров)](/docker_tasks/cAdvisor.md)
 
 - [Практическая работа 18 Тест скорости интернета Speedtest](/docker_tasks/Speedtest.md)
 

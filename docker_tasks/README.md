@@ -10,7 +10,7 @@
 
 - [Практическая работа 5 Alt Linux в Docker](/docker_tasks/altlunuxindocker.md)
 
-- [Практическая работа 6 Статический сайт на Apache]
+- [Практическая работа 6 Статический сайт на Apache](/docker_tasks/apachesostatiksite.md)
 
 - [Практическая работа 7 Metasploitable2 docker](/docker_tasks/metasploitable2.md)
 

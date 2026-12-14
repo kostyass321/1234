@@ -37,3 +37,5 @@
 - [Практическая работа 18 Тест скорости интернета Speedtest](/docker_tasks/Speedtest.md)
 
 - [Практическая работа 19 Файловый обменник](/docker_tasks/Fileobmen.md)
+
+- [Практическая работа 20 Jira](/docker_tasks/Jira.md)

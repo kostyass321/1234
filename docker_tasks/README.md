@@ -26,7 +26,7 @@
 
 - [Практическая работа 13 MySQL база данных](/docker_tasks/MySQL.md)
 
-- [Практическая работа 14 MongoDB (NoSQL)]
+- [Практическая работа 14 MongoDB (NoSQL)](/docker_tasks/monogoDB.md)
 
 - [Практическая работа 15 Portainer]
 

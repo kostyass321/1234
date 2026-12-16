@@ -39,3 +39,9 @@
 - [Практическая работа 19 Файловый обменник](/docker_tasks/Fileobmen.md)
 
 - [Практическая работа 20 Jira](/docker_tasks/Jira.md)
+
+
+
+
+
+- [Практическая работа 23 Doom/Freedoom](/docker_tasks/DoomFreedoom.md)

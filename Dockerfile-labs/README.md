@@ -12,4 +12,7 @@
 
 - [Простое приложение на Python](/Dockerfile-labs/my-python-app/my-python-app.md)
 
-- [Flask+Python (мини-проект)]()
+- [Flask+Python (мини-проект)](/Dockerfile-labs/simple_flask_app/Flask+Python_Mini.md)
+
+- [Приложение на C# (.NET) с публикацией](/Dockerfile-labs/MyApp/dotNet.md)
+

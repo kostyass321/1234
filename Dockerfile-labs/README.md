@@ -16,3 +16,4 @@
 
 - [Приложение на C# (.NET) с публикацией](/Dockerfile-labs/MyApp/dotNet.md)
 
+- [Консольное приложение на C++](/Dockerfile-labs/cpp-docker/cpp.md)
